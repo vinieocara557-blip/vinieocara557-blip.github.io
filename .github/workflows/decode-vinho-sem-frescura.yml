@@ -13,18 +13,21 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: |
-          set -euo pipefail
-          shopt -s nullglob
-          files=(vinho-sem-frescura/capa-vinho-sem-frescura.jpg.b64 vinho-sem-frescura/previa-*.jpg.b64)
-          if [ ${#files[@]} -eq 0 ]; then exit 0; fi
-          for src in "${files[@]}"; do
+      - shell: bash
+        run: |
+          set -eu
+          changed=0
+          for src in vinho-sem-frescura/capa-vinho-sem-frescura.jpg.b64 vinho-sem-frescura/previa-*.jpg.b64; do
+            [ -f "$src" ] || continue
             dst="${src%.b64}"
             base64 -d "$src" > "$dst"
             git rm "$src"
             git add "$dst"
+            changed=1
           done
-          git config user.name github-actions
-          git config user.email github-actions@users.noreply.github.com
-          git commit -m "Decode Vinho Sem Frescura images"
-          git push
+          if [ "$changed" -eq 1 ]; then
+            git config user.name github-actions
+            git config user.email github-actions@users.noreply.github.com
+            git commit -m "Decode Vinho Sem Frescura images"
+            git push
+          fi
