@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Vinho Sem Frescura — Curso online em 10 níveis</title>
-<meta name="description" content="Aprenda a escolher, harmonizar e servir vinho sem complicação. Curso online em 10 níveis com 20 videoaulas, 10 materiais em PDF, 50 perguntas de quiz e certificado. Por R$ 37.">
+<meta name="description" content="Aprenda a escolher, harmonizar e servir vinho sem complicação. Curso online em 10 níveis com 20 videoaulas, 10 materiais em PDF, 52 perguntas de quiz e certificado. Por R$ 37.">
 <meta name="theme-color" content="#21060f">
 <meta property="og:title" content="Vinho Sem Frescura — Curso online em 10 níveis">
 <meta property="og:description" content="Do básico ao avançado do dia a dia, um nível por vez: 20 videoaulas, materiais em PDF, quizzes e certificado. Por R$ 37.">
@@ -218,6 +218,29 @@ footer a{color:var(--gold-light)}
  .hero-actions{grid-column:1}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* Atualização do curso */
+.hero-bonus{margin:14px auto;display:flex;justify-content:center}
+.hero-bonus a{display:inline-block;padding:9px 15px;border:1px solid rgba(232,197,129,.55);border-radius:999px;background:rgba(27,5,12,.45);color:var(--gold-light);text-decoration:none;font-size:14px;font-weight:700;line-height:1.35;text-align:center}
+.topic-grid{display:grid;grid-template-columns:1fr;gap:14px}
+.topic{position:relative;padding:22px 20px;border-radius:18px;background:linear-gradient(145deg,#4b1025,#290812);border:1px solid rgba(232,197,129,.36);box-shadow:0 12px 30px rgba(0,0,0,.2)}
+.topic-tag{display:inline-block;background:var(--gold);color:#300914;border-radius:999px;padding:4px 11px;font-size:12px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;margin-bottom:12px}
+.topic h3{font-family:var(--serif);font-size:23px;line-height:1.2;color:var(--gold-light);margin:0 0 9px}
+.topic p{margin:0;color:var(--muted);line-height:1.6}
+.bonus-card{background:radial-gradient(ellipse at 0% 0%,#852343,#4b0e24 45%,#280711 100%);border:1px solid #c99e55;border-radius:26px;padding:26px 20px;color:var(--cream);box-shadow:0 22px 50px rgba(53,17,27,.24);display:grid;gap:22px}
+.bonus-head{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:10px}
+.bonus-label{background:linear-gradient(180deg,#ffe8b5,#e8c581);color:#300914;font-weight:800;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:7px 14px;border-radius:999px}
+.bonus-number{font-family:var(--serif);font-size:86px;line-height:1;font-weight:800;color:var(--gold-light);display:flex;align-items:baseline;gap:10px}
+.bonus-number span{font-size:29px;font-style:italic}
+.bonus-card h2{color:var(--cream);font-size:clamp(30px,7vw,44px);margin:10px 0 16px;line-height:1.12}
+.bonus-card p{line-height:1.65}
+.bonus-safe{margin-top:18px;padding:18px;border-radius:15px;background:rgba(27,5,12,.48);border-left:3px solid var(--gold)}
+.bonus-safe strong{display:block;color:var(--gold-light);font-size:18px;margin-bottom:6px}
+.bonus-safe p{margin:0}
+.bonus-card .bonus-note{font-size:13px;color:var(--muted);margin:14px 0 0}
+@media(min-width:700px){.topic-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.topic-grid{grid-template-columns:repeat(3,1fr)}.bonus-card{grid-template-columns:280px 1fr;padding:42px;align-items:center;gap:38px}.bonus-number{flex-direction:column;align-items:center;font-size:120px}.hero-bonus{justify-content:flex-start}}
+#bonus .bonus-card .eyebrow{color:var(--gold-light)}
 </style>
 </head>
 <body>
@@ -231,8 +254,8 @@ footer a{color:var(--gold-light)}
  <div class="wrap hero-grid">
   <div class="hero-copy">
    <span class="eyebrow">Curso online · 10 níveis · sem frescura</span>
-   <h1>Escolha o vinho certo <em class="gold-text">sem medo de errar</em>, um nível por vez.</h1>
-   <p class="lead">Um curso simples e direto para quem quer entender de vinho sem virar sommelier. Você aprende a escolher no mercado, pedir no restaurante, harmonizar com a comida e servir do jeito certo, com videoaulas curtas, material em PDF e quizzes.</p>
+   <h1>Escolha, sirva e aproveite vinho <em class="gold-text">sem medo de errar.</em></h1>
+   <p class="lead">Aprenda a escolher no mercado, pedir no restaurante, harmonizar com a comida brasileira, abrir vinho e espumante com segurança e servir do jeito certo. Um curso prático, direto e feito para quem não quer virar sommelier.</p>
   </div>
   <div class="stage" aria-label="Prévia do curso">
    <img class="laptop" src="previa-curso-notebook-aula.jpg" width="1100" height="645" alt="Videoaula do Nível 5 do curso sobre a faixa de preço de R$ 45 a R$ 85, vista em um notebook" fetchpriority="high">
@@ -242,16 +265,17 @@ footer a{color:var(--gold-light)}
   </div>
   <div class="hero-actions" id="hero-actions">
    <a class="cta green" id="btn-comprar-topo" href="https://pay.kiwify.com.br/Pl3Vnrt"><span>QUERO COMEÇAR O CURSO POR R$ 37</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+   <p class="hero-bonus"><a href="#bonus">Bônus incluído: 35 vinhos com bom custo-benefício e suas harmonizações</a></p>
    <div class="micro"><span>Acesso imediato ao Nível 1</span><span>•</span><span>Garantia de 7 dias</span><span>•</span><span>Pelo celular ou computador</span></div>
   </div>
  </div>
 </section>
 
 <div class="stats"><div class="wrap"><ul>
- <li><strong>10</strong><span>níveis, do básico ao avançado do dia a dia</span></li>
+ <li><strong>10</strong><span>níveis, liberados um por dia</span></li>
  <li><strong>20</strong><span>videoaulas curtas</span></li>
  <li><strong>10</strong><span>materiais em PDF</span></li>
- <li><strong>50</strong><span>perguntas de quiz</span></li>
+ <li><strong>52</strong><span>perguntas de quiz</span></li>
  <li><strong><svg viewBox="0 0 24 24" fill="none" stroke="#f0ca80" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:.95em;height:.95em;display:inline-block;vertical-align:-.05em"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8"/></svg></strong><span>certificado de conclusão com o seu nome</span></li>
 </ul></div></div>
 
@@ -274,25 +298,47 @@ footer a{color:var(--gold-light)}
   <li class="lvl"><span class="badge">2</span><div class="lvl-card"><span class="k">Nível 2</span><h3>Uvas tintas</h3><p>Cabernet Sauvignon, Malbec, Carménère, Merlot, Pinot Noir e outras tintas que resolvem a maioria das situações.</p><div class="meta"><span>2 videoaulas</span><span>PDF</span><span>Quiz</span></div></div></li>
   <li class="lvl"><span class="badge">3</span><div class="lvl-card"><span class="k">Nível 3</span><h3>Brancos, rosés e espumantes</h3><p>Os vinhos leves e refrescantes: Sauvignon Blanc, Chardonnay, Vinho Verde, rosés e espumantes.</p><div class="meta"><span>2 videoaulas</span><span>PDF</span><span>Quiz</span></div></div></li>
   <li class="lvl"><span class="badge">4</span><div class="lvl-card"><span class="k">Nível 4</span><h3>Como ler o rótulo</h3><p>Rótulo, contrarrótulo, “Vinho Fino”, uva, país, safra, teor alcoólico e tampa de rosca.</p><div class="meta"><span>2 videoaulas</span><span>PDF</span><span>Quiz</span></div></div></li>
-  <li class="lvl"><span class="badge">5</span><div class="lvl-card"><span class="k">Nível 5</span><h3>Escolher no mercado e faixas de preço</h3><p>O checklist de 60 segundos e a faixa de melhor custo-benefício para o dia a dia.</p><div class="meta"><span>2 videoaulas</span><span>PDF</span><span>Quiz</span></div></div></li>
-  <li class="lvl"><span class="badge">6</span><div class="lvl-card"><span class="k">Nível 6</span><h3>Vinho no restaurante</h3><p>Como ler a carta, mostrar sua faixa de preço com discrição, provar o vinho e evitar pagar o dobro.</p><div class="meta"><span>2 videoaulas</span><span>PDF</span><span>Quiz</span></div></div></li>
+  <li class="lvl"><span class="badge">5</span><div class="lvl-card"><span class="k">Nível 5</span><h3>Escolher no mercado e faixas de preço</h3><p>O checklist de 60 segundos, as faixas de preço, como comprar online com segurança e como montar uma caixa inicial de R$ 50, R$ 150 ou R$ 500.</p><div class="meta"><span>2 videoaulas</span><span>PDF</span><span>Quiz</span></div></div></li>
+  <li class="lvl"><span class="badge">6</span><div class="lvl-card"><span class="k">Nível 6</span><h3>Vinho no restaurante</h3><p>Como ler a carta, mostrar sua faixa de preço com discrição, provar o vinho e escolher um vinho para presentear.</p><div class="meta"><span>2 videoaulas</span><span>PDF</span><span>Quiz</span></div></div></li>
   <li class="lvl"><span class="badge">7</span><div class="lvl-card"><span class="k">Nível 7</span><h3>Harmonização básica</h3><p>A regra de ouro e as 4 leis para combinar vinho e comida sem complicação.</p><div class="meta"><span>2 videoaulas</span><span>PDF</span><span>Quiz</span></div></div></li>
   <li class="lvl"><span class="badge">8</span><div class="lvl-card"><span class="k">Nível 8</span><h3>Harmonização com comida brasileira</h3><p>Churrasco, feijoada, pizza, massas, sushi, peixes e o dia a dia: o mapa do que você realmente come.</p><div class="meta"><span>2 videoaulas</span><span>PDF</span><span>Quiz</span></div></div></li>
-  <li class="lvl"><span class="badge">9</span><div class="lvl-card"><span class="k">Nível 9</span><h3>Temperatura, taças, decantar e servir</h3><p>O jeito mais barato de melhorar qualquer vinho: temperatura certa, taça, aeração e serviço.</p><div class="meta"><span>2 videoaulas</span><span>PDF</span><span>Quiz</span></div></div></li>
-  <li class="lvl"><span class="badge">10</span><div class="lvl-card"><span class="k">Nível 10</span><h3>Guardar, conservar, erros comuns e próximos passos</h3><p>Como guardar vinho aberto e fechado, os erros clássicos que estragam a bebida e como continuar evoluindo.</p><div class="meta"><span>2 videoaulas</span><span>PDF</span><span>Quiz</span></div></div></li>
-  <li class="lvl final"><span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8"/></svg></span><div class="lvl-card"><span class="k">Conclusão</span><h3>Seu certificado</h3><p>Ao terminar o Nível 10, você recebe o Certificado de Conclusão e coloca o seu próprio nome nele.</p></div></li>
+  <li class="lvl"><span class="badge">9</span><div class="lvl-card"><span class="k">Nível 9</span><h3>Temperatura, taças, decantar e servir</h3><p>Temperatura certa, taças, decantação e como abrir vinho de rolha, tampa de rosca e espumante com segurança.</p><div class="meta"><span>2 videoaulas</span><span>PDF</span><span>Quiz</span></div></div></li>
+  <li class="lvl"><span class="badge">10</span><div class="lvl-card"><span class="k">Nível 10</span><h3>Guardar, conservar, erros comuns e próximos passos</h3><p>Como guardar vinho aberto e fechado, inclusive em apartamento quente, os mitos e erros comuns e como continuar evoluindo.</p><div class="meta"><span>2 videoaulas</span><span>PDF</span><span>Quiz</span></div></div></li>
+  <li class="lvl final"><span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8"/></svg></span><div class="lvl-card"><span class="k">Conclusão</span><h3>Seu certificado</h3><p>Depois dos 10 níveis, faça a prova final e tenha o Certificado de Conclusão com o seu nome.</p></div></li>
  </ol>
  <div class="unlock-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><p><strong>Como funciona a liberação:</strong> os níveis são liberados um por dia após a compra. No primeiro dia você já acessa o Nível 1, e a cada dia um novo nível é desbloqueado, até o Nível 10. Assim você aprende com calma, um passo de cada vez.</p></div>
  <div class="section-cta"><a class="cta green" href="https://pay.kiwify.com.br/Pl3Vnrt"><span>QUERO COMEÇAR PELO NÍVEL 1</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><p class="micro">R$ 37 <span>•</span> Garantia de 7 dias</p></div>
 </div></section>
 
+<section class="dark" id="pratica"><div class="wrap">
+ <div class="heading"><span class="eyebrow">Conteúdo para usar de verdade</span><h2>Do primeiro gole ao próximo brinde: <em class="gold-text">saiba o que fazer</em></h2><p>Situações do dia a dia explicadas passo a passo, sem complicar.</p></div>
+ <div class="topic-grid">
+  <article class="topic"><span class="topic-tag">Nível 9</span><h3>Abra vinho e espumante com segurança</h3><p>Saca-rolhas simples, saca-rolhas de garçom, tampa de rosca, rolha quebrada e espumante aberto sem estouro. Também: quanto servir e como segurar a taça.</p></article>
+  <article class="topic"><span class="topic-tag">Nível 6</span><h3>Acerte ao dar vinho de presente</h3><p>O que escolher para presentear, levar a um jantar, servir num churrasco ou brindar no Ano Novo.</p></article>
+  <article class="topic"><span class="topic-tag">Nível 5</span><h3>Comece com R$ 50, R$ 150 ou R$ 500</h3><p>Três sugestões de caixa inicial para conhecer estilos diferentes dentro do seu orçamento, com preços de referência que podem mudar.</p></article>
+  <article class="topic"><span class="topic-tag">Níveis 1, 4 e 10</span><h3>Deixe os mitos de lado</h3><p>Vinho mais velho é sempre melhor? As lágrimas na taça indicam qualidade? Veja o que realmente importa na hora de escolher e guardar.</p></article>
+  <article class="topic"><span class="topic-tag">Nível 10</span><h3>Guarde vinho em apartamento quente</h3><p>Onde colocar as garrafas sem precisar de adega, como proteger do calor e da luz e como conservar o vinho depois de aberto.</p></article>
+  <article class="topic"><span class="topic-tag">Todos os níveis</span><h3>Dicas que quase ninguém sabe</h3><p>Em todos os níveis, dicas práticas destacadas nos PDFs e nos vídeos para você lembrar na hora de comprar, servir ou guardar.</p></article>
+ </div>
+</div></section>
+
+<section class="light" id="bonus"><div class="wrap">
+ <div class="bonus-card">
+  <div class="bonus-head"><span class="bonus-label">Bônus incluído no curso</span><div class="bonus-number">35<span>vinhos</span></div></div>
+  <div><h2>35 vinhos com bom custo-benefício <em class="gold-text">e o que comer com cada um</em></h2>
+  <p>Uma lista de vinhos por faixa de preço, com sugestões de harmonização para consultar pelo celular no mercado ou em casa. Os preços são de referência e podem variar conforme a loja e a data.</p>
+  <div class="bonus-safe"><strong>Onde comprar vinho com segurança</strong><p>Orientações para escolher lojas confiáveis, evitar golpes na compra online e conferir a garrafa quando ela chegar.</p></div>
+  <p class="bonus-note">Conteúdo digital. Os vinhos da lista não acompanham a compra.</p></div>
+ </div>
+</div></section>
+
 <section class="light" id="como-funciona"><div class="wrap">
  <div class="heading"><span class="eyebrow">Dentro de cada nível</span><h2>Assista, leia e <em class="gold-text">teste o que aprendeu</em></h2><p>Cada nível foi pensado para fixar o conteúdo, não só para assistir.</p></div>
  <div class="inside">
-  <article class="card"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/></svg></span><h3>Videoaula principal</h3><p>De 3 a 4 minutos, com narração em português e imagens, explicando o tema do nível direto ao ponto.</p></article>
-  <article class="card"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span><h3>Vídeo “Na prática”</h3><p>Mais 2 a 3 minutos com exemplos do dia a dia, no mercado, no restaurante e na mesa, e uma revisão do quiz.</p></article>
+  <article class="card"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/></svg></span><h3>Videoaula principal</h3><p>Com narração em português, legendas e imagens, explicando o tema do nível direto ao ponto.</p></article>
+  <article class="card"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span><h3>Vídeo “Na prática”</h3><p>Uma segunda videoaula com exemplos do dia a dia, no mercado, no restaurante e na mesa, e uma revisão do quiz.</p></article>
   <article class="card"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h6"/></svg></span><h3>Material em PDF</h3><p>Conteúdo mais aprofundado, com tabelas e checklists para consultar no celular na hora de comprar ou servir.</p></article>
-  <article class="card"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 1-1 1.7"/><path d="M12 17h.01"/></svg></span><h3>Quiz de 5 perguntas</h3><p>Perguntas para conferir se você entendeu. O gabarito aparece no começo do nível seguinte.</p></article>
+  <article class="card"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 1-1 1.7"/><path d="M12 17h.01"/></svg></span><h3>Quiz com gabarito</h3><p>52 perguntas ao longo dos 10 PDFs: 5 por nível e 7 no Nível 9. O gabarito aparece no começo do nível seguinte; o do Nível 10, na página de conclusão.</p></article>
  </div>
  <div class="section-cta"><a class="cta" href="https://pay.kiwify.com.br/Pl3Vnrt"><span>QUERO O CURSO POR R$ 37</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><p class="micro">Garantia de 7 dias <span>•</span> Pagamento pela Kiwify</p></div>
 </div></section>
@@ -321,8 +367,9 @@ footer a{color:var(--gold-light)}
   <article class="card" style="background:linear-gradient(160deg,#3d0c1c,#250710);border-color:rgba(232,197,129,.35);color:var(--cream)"><h3 style="color:var(--gold-light)">No curso em 10 níveis</h3><ul class="includes" style="margin-top:10px">
    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>20 videoaulas: a aula principal e o vídeo “Na prática” de cada nível</span></li>
    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>10 materiais em PDF, um por nível, com tabelas e checklists</span></li>
-   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>50 perguntas de quiz, com gabarito</span></li>
+   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>52 perguntas de quiz, com gabarito</span></li>
    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Certificado de conclusão com o seu nome</span></li>
+   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Prova final do curso</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Bônus: lista de 35 vinhos com bom custo-benefício e harmonizações</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Bônus: guia “Onde comprar vinho com segurança”</span></li>
   </ul></article>
   <article class="card" style="background:linear-gradient(160deg,#3d0c1c,#250710);border-color:rgba(232,197,129,.35);color:var(--cream)"><h3 style="color:var(--gold-light)">E também o guia de bolso</h3><ul class="includes" style="margin-top:10px">
    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>O e-book Vinho Sem Frescura em PDF, com 6 capítulos</span></li>
@@ -363,12 +410,13 @@ footer a{color:var(--gold-light)}
   <h2>10 níveis para escolher vinho sem frescura</h2>
   <ul class="includes">
    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>10 níveis com 20 videoaulas</span></li>
-   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>10 materiais em PDF e 50 perguntas de quiz</span></li>
+   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>10 materiais em PDF e 52 perguntas de quiz</span></li>
    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Guia de bolso em PDF com 2 bônus</span></li>
    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Certificado de conclusão com o seu nome</span></li>
+   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Prova final do curso</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Bônus: lista de 35 vinhos com bom custo-benefício e harmonizações</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Bônus: guia “Onde comprar vinho com segurança”</span></li>
    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Garantia de 7 dias</span></li>
   </ul>
-  <div class="price"><div class="only">Pagamento único</div><div class="amount"><small>R$</small>37<span class="cents">,00</span></div><div class="anchor">Menos que uma garrafa de vinho, para aprender a escolher melhor todas as próximas.</div></div>
+  <div class="price"><div class="only">Pagamento único</div><div class="amount"><small>R$</small>37<span class="cents">,00</span></div><div class="anchor">Acesso aos 10 níveis, à prova final e a todos os bônus.</div></div>
   <a class="cta green" id="btn-comprar" href="https://pay.kiwify.com.br/Pl3Vnrt"><span>QUERO O CURSO VINHO SEM FRESCURA</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
   <div class="micro">Compra segura pela Kiwify <span>•</span> Garantia de 7 dias</div>
   <p style="margin-top:14px;font-size:13.5px;color:var(--muted)">Os níveis são liberados um por dia após a compra.</p>
@@ -391,7 +439,8 @@ footer a{color:var(--gold-light)}
  <details><summary>Preciso entender de vinho antes de começar?</summary><p>Não. O Nível 1 começa pelo básico, explicando o que é vinho e quais são os tipos, tudo em linguagem simples.</p></details>
  <details><summary>Consigo assistir pelo celular?</summary><p>Sim. As videoaulas, os PDFs e os quizzes funcionam no celular, no tablet ou no computador.</p></details>
  <details><summary>O guia de bolso continua incluído?</summary><p>Sim. Além do curso, você recebe o e-book Vinho Sem Frescura em PDF, com 6 capítulos e os 2 bônus: o checklist de 60 segundos e a tabela de harmonização e temperatura.</p></details>
- <details><summary>Como funciona o certificado?</summary><p>Ao concluir o Nível 10, você tem acesso ao Certificado de Conclusão. Você digita o seu nome e baixa o certificado em PDF.</p></details>
+ <details><summary>Quais bônus acompanham o curso?</summary><p>Além do guia de bolso com seus 2 bônus, você recebe a lista de 35 vinhos com bom custo-benefício e harmonizações, junto com o guia “Onde comprar vinho com segurança”.</p></details>
+ <details><summary>Como funciona o certificado?</summary><p>Depois dos 10 níveis e da prova final, você tem acesso ao Certificado de Conclusão. Você digita o seu nome e baixa o certificado em PDF.</p></details>
  <details><summary>Vou receber vinho ou um livro físico?</summary><p>Não. O curso é 100% online e digital. Nenhum vinho ou item físico está incluído.</p></details>
  <details><summary>O pagamento é seguro?</summary><p>Sim. O pagamento é processado pela Kiwify, plataforma de cursos online. As formas de pagamento disponíveis aparecem na página de checkout.</p></details>
  </div>
